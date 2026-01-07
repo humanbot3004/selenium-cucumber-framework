@@ -1,0 +1,45 @@
+# Maven target directory
+/target/
+
+# Compiled class files
+*.class
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*~
+
+# Package files
+*.jar
+*.war
+*.ear
+
+# IntelliJ IDEA
+/.idea/
+*.iml
+*.iws
+/out/
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Test reports / surefire
+**/surefire-reports/
+**/failsafe-reports/
+
+# Maven wrapper (keep wrapper scripts, ignore local wrapper config cache)
+.mvn/wrapper/maven-wrapper.properties
+
+# Build system directories
+build/
+bin/
+dist/
